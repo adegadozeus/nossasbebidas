@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="pt_BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adega do Zeus</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background: #0d0d0d;
+            color: #f5f5f5;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background: linear-gradient(90deg, #000000, #1a0033, #001133);
+            padding: 20px;
+            text-align: center;
+            border-bottom: 2px solid #6c63ff;
+        }
+
+        header img {
+            max-width: 120px;
+            border-radius: 50%;
+            margin-bottom: 10px;
+        }
+
+        header h1 {
+            color: #6c63ff;
+            font-size: 2.5rem;
+            margin: 0;
+            letter-spacing: 3px;
+        }
+
+        section {
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        section h2 {
+            color: #6c63ff;
+            margin-bottom: 20px;
+            font-size: 2rem;
+            text-transform: uppercase;
+        }
+
+        .combo {
+            background: rgba(20, 20, 20, 0.9);
+            border: 1px solid #6c63ff;
+            border-radius: 15px;
+            padding: 20px;
+            margin: 20px auto;
+            max-width: 600px;
+            box-shadow: 0 0 15px rgba(108, 99, 255, 0.6);
+            transition: transform 0.3s ease-in-out;
+        }
+
+        .combo:hover {
+            transform: scale(1.03);
+            box-shadow: 0 0 25px rgba(138, 43, 226, 0.9);
+        }
+
+        .combo h3 {
+            color: #00bfff;
+            margin-bottom: 10px;
+        }
+
+        .combo ul {
+            list-style: none;
+            padding: 0;
+            margin: 10px 0;
+        }
+
+        .combo ul li {
+            margin: 5px 0;
+            color: #ddd;
+        }
+
+        .combo p {
+            font-weight: bold;
+            color: #6c63ff;
+            font-size: 1.2rem;
+        }
+
+        .combo img {
+            max-width: 300px;
+            border-radius: 10px;
+            margin-top: 10px;
+        }
+
+        .promo {
+    text-align: center;
+    padding: 40px 20px;
+    background: linear-gradient(135deg, #0d0d0d, #1a0033, #001133);
+    color: #f5f5f5;
+    border-top: 2px solid #6c63ff;
+    border-bottom: 2px solid #6c63ff;
+}
+
+.promo h3 {
+    font-size: 1.4rem;
+    margin-bottom: 15px;
+    line-height: 1.6;
+}
+
+.promo .destaque {
+    color: #00ff88;
+    font-weight: bold;
+    text-shadow: 0 0 10px #00ff88;
+}
+
+.wpp {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background: #25D366;
+    color: #fff;
+    font-size: 1.3rem;
+    font-weight: bold;
+    padding: 14px 28px;
+    border-radius: 50px;
+    text-decoration: none;
+    transition: all 0.3s ease-in-out;
+    box-shadow: 0 0 15px rgba(37, 211, 102, 0.8);
+}
+
+.wpp img {
+    width: 28px;
+    height: 28px;
+}
+
+.wpp:hover {
+    background: #1ebe5c;
+    transform: scale(1.08);
+    box-shadow: 0 0 25px rgba(37, 211, 102, 1);
+}
+
+
+        footer {
+            background: #111;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+            border-top: 1px solid #6c63ff;
+            font-size: 1rem;
+            color: #aaa;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <img src="Images/logo.png" width="150" height="150">
+        </nav>
+    </header>
+    <section>
+        <h2>Nossos Combos</h2>
+    <div class="combo">
+        <h3>Combo Gin Eternity de Morango</h3>
+        <ul>
+            <li>1 - Gin Eternity Morango - 900ml</li>
+            <li>1 - Energético Baly Morango - 2 Litros</li>
+            <li>5 - Gelos de Frutas Vermelhas(Variados)</li>
+            <li>5 - Copos e canudos</li>
+        </ul>
+        <p>Preço: R$47,00</p>
+        <img src="Images/EternityMorango.png">
+    </div>
+    <div class="combo">
+        <h3>Combo Gin Eternity Tropical</h3>
+        <ul>
+            <li>1 - Gin Eternity Tropical - 900ml</li>
+            <li>1 - Energético Vibe - 2 Litros</li>
+            <li>5 - Gelos de Água de Coco(Variados)</li>
+            <li>5 - Copos e canudos</li>
+        </ul>
+        <p>Preço: R$47,00</p>
+        <img src="Images/EternityTropical.png">
+    </div>
+    <div class="combo">
+        <h3>Combo Gin Eternity Tradicional</h3>
+        <ul>
+            <li>1 - Gin Eternity Tradicional - 900ml</li>
+            <li>1 - Energético Vibe - 2 Litros</li>
+            <li>5 - Gelos de Água de Coco(Variados)</li>
+            <li>5 - Copos e canudos</li>
+        </ul>
+        <p>Preço: R$47,00</p>
+        <img src="Images/EternityTradicional.png">
+    </div>
+    <div class="combo">
+        <h3>Combo Gin Eternity de Melância</h3>
+        <ul>
+            <li>1 - Gin Eternity de Mêlancia - 900ml</li>
+            <li>1 - Energético Vibe - 2 Litros</li>
+            <li>5 - Gelos de Frutas Vermelhas(Variados)</li>
+            <li>5 - Copos e canudos</li>
+        </ul>
+        <p>Preço: R$47,00</p>
+        <img src="Images/EternityMelancia.png">
+    </div>
+    <div class="combo">
+        <h3>Combo Gin Rock´s de Melância</h3>
+        <ul>
+            <li>1 - Gin Rock's Melância - 1L</li>
+            <li>1 - Energético Baly Melância - 2L</li>
+            <li>5 - Gelos de Frutas Vermelhas(Variados)</li>
+            <li>5 - Copos e canudos</li>
+        </ul>
+        <p>Preço: R$57,00</p>
+        <img src="Images/rocksMelancia.png">
+    </div>
+    <div class="combo">
+        <h3>Combo Gin Rock´s de Morango</h3>
+        <ul>
+            <li>1 - Gin Rock's Morango - 1L</li>
+            <li>1 - Energético Baly Morango - 2L</li>
+            <li>5 - Gelos de Frutas Vermelhas(Variados)</li>
+            <li>5 - Copos e canudos</li>
+        </ul>
+        <p>Preço: R$57,00</p>
+        <img src="Images/RocksMorango.png">
+    </div>
+    <div class="combo">
+        <h3>Combo Gin Rock´s Tradicional</h3>
+        <ul>
+            <li>1 - Gin Rock's Tradicional - 1L</li>
+            <li>1 - Energético Vibe Tradicional - 2L</li>
+            <li>5 - Gelos de Água de coco(Variados)</li>
+            <li>5 - Copos e canudos</li>
+        </ul>
+        <p>Preço: R$57,00</p>
+        <img src="Images/RocksTradicional.png">
+    </div>
+    </section>
+    <section>
+        <h2>Copão de Gin</h2>
+        <div class="combo">
+            <h3>Combo de Gin</h3>
+            <h3>Sabores:</h3>
+            <ul>
+                <li>Melância</li>
+                <li>Morango</li>
+                <li>Tropical</li> 
+                <li>Gin Puro</li>
+            </ul>
+            <h3>Todas as opções vai com Energêtico e Gelo</h3>
+            <p>Preço: R$17,00</p>
+            <img src="Images/copao.png">
+        </div>
+    </section>
+    <section class="promo">
+        <h3>❄️ Todas as bebidas chegam super geladas, prontas para curtir!</h3>
+        <h3>🔥 Faça seu pedido pelo WhatsApp e garanta <span class="destaque">15% OFF</span> na primeira compra!</h3>
+        <a href="https://wa.me/5511915872287" target="_blank" class="wpp">
+            <img src="Images/wpp.png" alt="WhatsApp">
+            Fale Conosco
+        </a>
+    </section>
+</body>
+</html>
